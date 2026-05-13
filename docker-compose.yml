@@ -1,0 +1,17 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: cbm-neo4j
+    ports:
+      - "7474:7474"   # Browser UI → http://localhost:7474
+      - "7687:7687"   # Bolt driver
+    environment:
+      NEO4J_AUTH: neo4j/cbmpassword
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_security_procedures_unrestricted: "apoc.*,db.*"
+    volumes:
+      - cbm_neo4j_data:/data
+    restart: unless-stopped
+
+volumes:
+  cbm_neo4j_data:

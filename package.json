@@ -1,0 +1,36 @@
+{
+  "name": "cbm-memory",
+  "version": "0.1.0",
+  "description": "Codebase memory CLI — index your projects once, reference forever",
+  "type": "module",
+  "bin": {
+    "cbm": "src/cli.js"
+  },
+  "files": [
+    "src/",
+    "docker-compose.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "codebase",
+    "memory",
+    "ai",
+    "context",
+    "neo4j",
+    "cli",
+    "openrouter"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "ignore": "^5.3.0",
+    "neo4j-driver": "^5.18.0",
+    "openai": "^4.47.0",
+    "ora": "^8.0.0"
+  }
+}
